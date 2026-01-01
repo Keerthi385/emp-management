@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th = "http://www.thymeleaf.org">
+	<head>
+		<title>dashboard</title>
+		<style>
+			#all{
+				background-color: green;
+				color: white
+			}
+		</style>
+	</head>
+	<body id="all">
+		<h1>Welcome To Emp Dashboard</h1>
+		
+		<h1><b>Name: </b><span th:text="${emp.name}"></span></h1>
+		<h1><b>Email: </b><span th:text="${emp.email}"></span></h1>
+		
+		
+		<a href="/logout">Logout</a>
+	</body>
+</html>
